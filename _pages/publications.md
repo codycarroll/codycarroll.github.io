@@ -112,6 +112,9 @@ Posters
 
 <div class="num-list" markdown="1">
 
+1. _TRIM it! Multilevel Latency Estimation for EEG Data Analysis._<br/>
+S. Baral, K. Winsler, <b>C. Carroll</b>, S. J. Luck. _Society for Neuroscience (SfN) Annual Meeting (2026)._ <a href="/assets/pdf/posters/TRIM_SfN_Poster.pdf" target="_blank">(poster)</a>.
+
 1. _Network-Informed Functional Kinase Activity Profiling in a BRAF-Mutant Colorectal Cancer Patient-Derived Xenograft Model._<br/>
 B. Karimi&dagger;, H. Lin, <b>C. Carroll</b>, J.-P. Coppé. _American Society for Radiation Oncology (ASTRO) Annual Meeting (2026)._ <a href="/assets/pdf/posters/Network_Kinase_Profiling.pdf" target="_blank">(poster)</a>.
 
