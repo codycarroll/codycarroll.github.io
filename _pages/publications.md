@@ -50,6 +50,9 @@ P. Dubey, Y. Chen&#42;, Á. Gajardo&#42;, S. Bhattacharjee&#42;, <b>C. Carroll&#
 1. <img class="pub-icon" src="/assets/images/pubs/goats.jpg" alt=""> _Comparison of Diagnostic Predictors of Neonatal Survivability in Non-Domestic Caprinae._<br/>
 T. N. Bliss, M. J. Marinkovich, R. E. Burns, <b>C. Carroll</b>, M. M. Clancy, L. L. Howard. _Journal of Zoo and Wildlife Medicine 53(1), 31–40 (2022)._ <a href="/assets/pdf/goats.pdf" target="_blank">(pdf)</a>.
 
+1. <img class="pub-icon" src="/assets/images/pubs/xcr.jpg" alt=""> _Intercomponent Time Dynamics for Multivariate Functional Data._<br/>
+<b>C. Carroll</b>. _Ph.D. Dissertation, University of California, Davis (2021)._ <a href="/assets/pdf/dissertation.pdf" target="_blank">(pdf)</a>.
+
 1. <img class="pub-icon" src="/assets/images/pubs/xcr.jpg" alt=""> _Cross-component Registration for Multivariate Functional Data, with Application to Growth Curves._<br/>
 <b>C. Carroll</b>, H.-G. Müller, A. Kneip. _Biometrics 77(3), 839–851 (2021)._ <a href="/assets/pdf/xcr.pdf" target="_blank">(pdf)</a>.
 
